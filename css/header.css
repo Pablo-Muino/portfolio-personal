@@ -12,6 +12,7 @@ header {
     align-items: center;        /*Se especifica que los elementos del header estén alineados en el centro*/
     position: fixed;        /*Se especifica que el header no se moverá de la pantalla aún habiendo scroll*/
     top: 0;     /*El header estará anclado a la parte superior de la pantalla*/
+    z-index: 10;        /*Se establece que el header tenga mayor prioridad que otros elementos*/
 }
 
 .headerNombre {

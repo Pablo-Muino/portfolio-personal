@@ -86,11 +86,63 @@ header a:hover, footer a:hover{     /*Efecto que se realizará sobre los hiperv�
     text-align: end;        /*El texto está alineado a la derecha*/
 }
 
-.encabezado img {
-    margin-top: 25px;       /*La imagen de la section encabezado tiene un margen superior de 25px*/
+.imagenes {
+    position: relative;     /*El contenedor imagenes se especifica que salga del flujo normal*/
+    display: flex;
+    justify-content: center;        /*Los elementos del contenedor están centrados en el eje principal*/
+    align-items: center;        /*Los elementos del contenedor están centrados en el eje horizontal*/
+    width: 80%;     /*El ancho es del 80% del espacio posible*/
+    margin-top: 25px;       /*Tiene un margen superior de 25px*/
+}
+
+.imagenes img {
+    display: block;     /*Se especifica que la imagen sea un elemento bloque*/
     object-fit: cover;      /*La imagen ocupa todo el espacio posible*/
     border: 5px solid #dce5ef;
-    width: 80%;     /*La imagen ocupa de ancho un 80% del espacio total*/
+    width: 100%;     /*La imagen ocupa de ancho un 80% del espacio total*/
+}
+
+.imagenes button{
+    position: absolute;     /*Los botones están posicionados fuera del flujo normal*/
+    height: 100%;       /*La altura es del 100% del espacio posible*/
+    background-color: transparent;
+    border: none;
+    font-size: 6em;     /*El tamaño de fuente es de 6em*/
+    color: #F5DCE9;
+    cursor: pointer;        /*Al pasar el ratón por encima cambiará el icono*/
+    text-shadow: 2px 3px 4px #b85d8b;       /*El texto de los botones tienen un sombreado*/
+    padding-right: 10px;        /*Hay un espaciado izquierdo de 10px*/
+    padding-left: 10px;     /*Hay un espaciado derecho de 10px*/
+}
+
+.imagenes button:hover {
+    backdrop-filter: blur(5px);     /*Al pasar el ratón por encima el fondo estará difuminado*/
+    -webkit-backdrop-filter: blur(5px);
+}
+
+.botonIzquierda {
+    left: 0.01px;       /*El botónIzquierda está posicionado 0.01px de la izquierda del contendor*/
+}
+
+.botonIzquierda:hover {
+    background: linear-gradient(        /*El fondo es una gradiante de transparente a negro hacia la derecha*/
+        to right,
+        rgba(0, 0, 0, 0.8),
+        transparent
+    );
+}
+
+.botonDerecha {
+    right: 0.01px;      /*El botónDerecha está posicionado 0.01px de la derecha del contendor*/
+}
+
+.botonDerecha:hover {
+    right: 0;
+    background: linear-gradient(        /*El fondo es una gradiante de transparente a negro hacia la izquierda*/
+        to left,
+        rgba(0, 0, 0, 0.8),
+        transparent
+    );
 }
 
 @media screen and (max-width: 1000px) {
@@ -98,6 +150,14 @@ header a:hover, footer a:hover{     /*Efecto que se realizará sobre los hiperv�
         margin-bottom: 50px;        /*El margen inferior será de 50px*/
     }
 
+    .imagenes button {
+        font-size: 4em;     /*El tamaño de fuente será de 4em*/
+        padding-right: 5px;     /*El espaciado derecho será de 5px*/
+        padding-left: 5px;      /*El espaciado izquierdo será de 5px*/
+    }
+}
+
+@media screen and (max-width: 750px) {
     .encabezado .tituloDescripcion {
         flex-direction: column;     /*Los elementos del div tituloDescripcion estarán dispuestos en una columna*/
         justify-content: center;        /*Los elementos estarán centrados en el eje principal*/
@@ -112,6 +172,12 @@ header a:hover, footer a:hover{     /*Efecto que se realizará sobre los hiperv�
 
     .encabezado .tituloDescripcion, img {
         width: 40dvh;       /*El ancho del div tituloDescripcion y de la imagen será de 40dvh*/
+    }
+
+    .imagenes button {
+        font-size: 2em;     /*El tamaño de fuente será de 2em*/
+        padding-right: 2.5px;       /*El espaciaddo derecho será de 2.5px*/
+        padding-left: 2.5px;        /*El espaciado derecho será de 2.5px*/
     }
 }
 
