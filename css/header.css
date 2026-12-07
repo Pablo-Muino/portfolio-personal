@@ -82,6 +82,10 @@ header {
     filter: hue-rotate(24deg);      /*Se cambiará el tono del div CV 24 grados en el círculo cromático de colores*/
 }
 
+.abrirMenu, .cerrarMenu {
+    display: none;      /*Los botones de abrir y cerrar el menú desplegable no aparecerán en un principio*/
+}
+
 @media screen and (max-width: 1000px) {     /*Media query que se efectuará cuando la pantalla tenga como máximo 1000px de ancho*/
     .headerNombre p {
         font-size: 1em;     /*Se cambiará el tamaño de fuente del texto del div headerNombre*/
@@ -123,15 +127,62 @@ header {
         width: 70px;        /*Se cambiará el ancho del botón para que ocupe menos*/
     }
 
-    .apartados ul {
-        font-size: 0.8em;       /*Se cambiará el tamaño de fuente del texto de los apartados*/
-        display: grid;      /*Se cambiará el display de flex a grid*/
-        grid-template-rows: repeat(4, 1fr);      /*Se especificará que el grid tenga 4 filas del mismo tamaño*/
-        row-gap: 2.5px;      /*Se especificará que el espacio entre las filas sea de 2.5px*/
+    .headerApartados .apartados {
+        position: fixed;        /*El nav pasará a estar fijo*/
+        top: -100dvh;       /*Estará fuera de la pantalla para que no sea visible e un primmer momento*/
+        left: 0;        /*Estará alineado a la izquierda*/
+        background-color: #102d50;
+        padding: 20px;      /*Tendrá un espaciado de 20px*/
+        width: calc(100% - 40px);       /*El ancho será el 100% menos los espaciados laterales*/
+        height: calc(100dvh - 40px);        /*El alto será el 100% menos los espaciados verticales*/
+        transition: top 1s;     /*La transición cuando aparezca será de 1s*/
     }
 
-    .headerApartados {
-        gap: 20px;      /*El espaciado entre apartados será menor*/
+    .headerApartados .apartados.menuDesplegado {
+        top:0;      /*Cuando el nav tenga la clase menuDesplegado aparecerá en pantalla, teniendo su alto el principio de la pantalla*/
+    }
+
+    .headerApartados .apartados ul {
+        flex-direction: column;     /*Los elementos de la lista estarán dispuestos en una columna*/
+        align-items: start;     /*Los elementos estarán alineados a la izquierda en el eje horizontal*/
+        gap: 40px;      /*Tendrá un espaciado entre elementos de 40px*/
+        margin-top: 30px;       /*Tendrá un margen superior de 30px*/
+        margin-left: 10px;      /*Tendrá un margen izquierdo de 10px*/
+    }
+
+    .headerApartados .apartados li {
+        font-size: 2em;     /*El tamaño de fuente de los elementos de la lista será ded 2em*/
+        border-bottom: 5px solid #D98BAF;       /*Los elementos tendrán un borde inferior para hacer una separación más visual*/
+        padding-bottom: 20px;       /*Los elementos tendrán un espaciado inferior de 20px*/
+    }
+
+    .cerrarMenu {
+        display: block;     /*El botón de cerrar el menú pasará a ser un elemento bloque*/
+        border: none;
+        background-color: transparent;
+        color: #D98BAF;
+        font-size: 2em;     /*El tamaño de fuente del botón será de 2em*/
+        position: absolute;     /*Se sacará del flujo normal*/
+        top: 20px;      /*Estará situado a 20px del límite superior*/
+        right: 20px;        /*Estará situado a 20px del límite derecho*/
+    }
+
+    .abrirMenu {
+        display: block;     /*El botón de abrir el menú pasará a ser un elemento bloque*/
+        background-color: transparent;
+        width: 50px;        /*Tendrá un ancho de 50px*/
+        padding: 10px 5px;      /*Tendrá un espaciado de 10px arriba y abajo y de 5px a los lados*/
+        border: 3px solid #D98BAF;
+        border-radius: 5px;     /*El botón será semicuadrado*/
+        display: flex;
+        flex-direction: column;     /*Los elementos del botón estarán dispuestos en una sola columna*/
+        gap: 10px;      /*Los elementos tendrán un espaciado entre ellos de 10px*/
+    }
+
+    .abrirMenu span {
+        display: block;     /*Los span dentro del botón de abrir el menú serán elementos bloque*/
+        background-color: #b85d8b;
+        height: 3px;        /*Los elementos tendrán una altura de 3px*/
     }
 }
 

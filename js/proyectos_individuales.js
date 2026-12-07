@@ -1,10 +1,10 @@
-// Se obtienen los parámtros de la página actual en la que está el navegador
+//Se obtienen los parámtros de la página actual en la que está el navegador
 const parametros = new URLSearchParams(window.location.search);
 
-// Se obtiene, de esos parámetros, el parámetro id creado para identificar cada proyecto
+//Se obtiene, de esos parámetros, el parámetro id creado para identificar cada proyecto
 const idProyecto = parametros.get("id");
 
-// Una vez se tiene el id del proyecto se busca en la lista de proyectos ese id, obteniendo así el objeto proyecto que se corresponde
+//Una vez se tiene el id del proyecto se busca en la lista de proyectos ese id, obteniendo así el objeto proyecto que se corresponde
 const proyectoSeleccionado = proyectos.find(
     proyecto => proyecto.id === idProyecto
 );
@@ -25,7 +25,7 @@ function actualizarImagen() {
     imagenProyecto.alt = "Imagen completa del proyecto " + proyectoSeleccionado.titulo;
 }
 
-// Ya con el proyecto obtenido, si existe, se obtendrán cada uno de los contenedores de los parámetros que queremos rellenar dinámicamente con la información del proyecto seleccionado
+//Ya con el proyecto obtenido, si existe, se obtendrán cada uno de los contenedores de los parámetros que queremos rellenar dinámicamente con la información del proyecto seleccionado
 if (proyectoSeleccionado) {
     document.getElementById("tituloProyecto").textContent = proyectoSeleccionado.titulo;
     document.getElementById("descripcion").textContent = proyectoSeleccionado.descripcion;

@@ -1,7 +1,7 @@
 /**
  * Clase que guarda la lista de proyectos en por antigüedad, siendo siempre el primero el proyecto que se está trabajando actualmente
  */
-const proyectos = [     // Se crea la constante proyectos donde se especifican y almacenan la información de los proyetos que se quieren crear
+const proyectos = [     //Se crea la constante proyectos donde se especifican y almacenan la información de los proyetos que se quieren crear
     new Proyecto (
         "portfolio",
         "Portfolio Personal",

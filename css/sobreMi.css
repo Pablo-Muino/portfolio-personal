@@ -31,7 +31,7 @@ a {
     transition: transform 0.5s;     /*Se atribuye una transición a los hipervículos que durará 0.5s*/
 }
 
-a:hover {        /*Efecto que se realizará sobre los hipervínculos al pasar el ratón por encima*/
+a:not(.imagenCV a):hover {        /*Efecto que se realizará sobre los hipervínculos al pasar el ratón por encima, excepto el enlace del div imagenCV*/
     transform: scale(1.2);      /*Se escala el tamaño del hipervínculo a 1.2 veces su tamaño original*/
 }
 
@@ -154,6 +154,11 @@ header a:hover, footer a:hover{     /*Efecto que se realizará sobre los hiperv�
     border: 5px solid #b85d8b;
     color: white;
     padding: 10px 20px 10px 20px;       /*El espaciado alrededor es de 10px arriba, 20px a la derecha, 10px abajo y 20px a la izquierda*/
+    transition: filter 0.5s;        /*Se atribuye una transición al enlace que durará 0.5s*/
+}
+
+.imagenCV a:hover {       /*Efecto que se realizará el div CV al pasar el ratón por encima*/
+    filter: hue-rotate(24deg);      /*Se cambiará el tono del div CV 24 grados en el círculo cromático de colores*/
 }
 
 .habilidadesTecnicas {
