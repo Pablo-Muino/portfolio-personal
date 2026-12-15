@@ -12,7 +12,7 @@ header {
     align-items: center;        /*Se especifica que los elementos del header estén alineados en el centro*/
     position: fixed;        /*Se especifica que el header no se moverá de la pantalla aún habiendo scroll*/
     top: 0;     /*El header estará anclado a la parte superior de la pantalla*/
-    z-index: 10;        /*Se establece que el header tenga mayor prioridad que otros elementos*/
+    z-index: 10;        /*Se establece que el header tenga menor prioridad que otros elementos*/
 }
 
 .headerNombre {
@@ -40,7 +40,7 @@ header {
     display: flex;
     justify-content: space-between;      /*Se especifica que los elementos del div headerApartados estén espaciados equitativamente*/
     align-items: center;        /*Se especifica que los elementos del div headerApartados estén alineados en el centro*/
-    gap: 30px;      /*El espacio que separa a ambos elementos será de 30px*/
+    gap: 50px;      /*El espacio que separa a ambos elementos será de 50px*/
 }
 
 .apartados ul {
@@ -52,6 +52,10 @@ header {
     list-style: none;       /*Se eliminan los marcadores de la lista*/
 }
 
+.apartados {
+    z-index: 11;        /*Se establece que el div apartados tenga menor prioridad que otros elementos*/
+}
+
 .apartados a {
     display: inline-block;      /*Se especifica que los enlaces del nav apartados sean inline-block*/
 }
@@ -60,6 +64,13 @@ header {
     text-decoration: none;      /*Se indica que los hipervínculos no tengan ningún estilo*/
     color: white;       /*Se indica que los hipervínculos sean de color blanco*/
     font-size: 1.1em;       /*Se indica que el tamaño de fuente sea 1.1em*/
+}
+
+.CV_interruptor {
+    display: flex;
+    justify-content: center;        /*Los elementos están centrados en el eje principal*/
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    gap: 30px;      /*El espacio entre elementos es de 30px*/
 }
 
 .CV {
@@ -74,6 +85,10 @@ header {
 }
 
 .CV a {
+    display: inline-flex;
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    gap: 10px;      /*El espacio entre elementos es de 10px*/
+    width: fit-content;     /*Se indica que el ancho que ocupe sea sólo el que ocupa su contenido*/
     text-decoration: none;      /*Se indica que los hipervínculos no tengan ningún estilo*/
     color: white;       /*El color de fuente será blanco*/
 }
@@ -86,6 +101,37 @@ header {
     display: none;      /*Los botones de abrir y cerrar el menú desplegable no aparecerán en un principio*/
 }
 
+.interruptor {
+    width: 40px;        /*El ancho es de 40px*/
+    height: 30px;       /*El alto es de 30px*/
+    border-radius: 75px;        /*Los bordes están semi redondeados*/
+    cursor: pointer;        /*El cursor cambiará al pasar por encima del elemento*/
+    position: relative;
+    transition: background-color 0.5s;      /*Se le asigna una transición en el color de fondo que durará 0.5s*/
+    background-color: #a6dfe0;
+}
+
+.interruptor span {
+    display: block;     /*Se indica que el elemento pasa a ser un elemento bloque*/
+    height: 30px;       /*La altura es de 30px*/
+    width: 30px;        /*El ancho es de 30px*/
+    border-radius: 50%;     /*Los bordes están completamente redondeados (círculo)*/
+    background-image: radial-gradient(#a6dfe0, #288fcf);
+    position: absolute;     /*Se indica que el elemento va a tomar de referencia de posición su elemento antecesor posicionado*/
+    top: 0;
+    left: 10px;     /*El elemento se separa 10px del límite izquierdo*/
+    transition: left 0.5s;      /*Se le asigna una transición a la posición izquierda que durará 0.5s*/
+}
+
+.modoOscuro {
+    background-color: #000;
+}
+
+.modoOscuro span {
+    left: 0;
+    background-image: radial-gradient(#ccc, #555);
+}
+
 @media screen and (max-width: 1000px) {     /*Media query que se efectuará cuando la pantalla tenga como máximo 1000px de ancho*/
     .headerNombre p {
         font-size: 1em;     /*Se cambiará el tamaño de fuente del texto del div headerNombre*/
@@ -93,8 +139,7 @@ header {
     }
 
     .headerApartados {
-        gap: 15px;      /*Se cambiará el espacio entre elementos del div headerApartados*/
-        font-size: 1em;     /*Se cambiará el tamaño de fuente de los textos del div headerApartados*/
+        font-size: 0.8em;     /*Se cambiará el tamaño de fuente de los textos del div headerApartados*/
     }
 
     .headerNombre {
@@ -124,7 +169,10 @@ header {
 
     .CV {
         font-size: 0.8em;     /*Se cambiará el tamaño de fuente del texto del div CV*/
-        width: 70px;        /*Se cambiará el ancho del botón para que ocupe menos*/
+    }
+
+    .headerApartados {
+        gap: 30px;      /*El espacio entre elementos será de 30px*/
     }
 
     .headerApartados .apartados {
@@ -183,6 +231,11 @@ header {
         display: block;     /*Los span dentro del botón de abrir el menú serán elementos bloque*/
         background-color: #b85d8b;
         height: 3px;        /*Los elementos tendrán una altura de 3px*/
+    }
+
+    .CV_interruptor {
+        flex-direction: column-reverse;     /*Los elementos se redistribuirán en una sola columna invirtiendose el orden*/
+        gap: 20px;      /*El espacio entre elementos será de 20px*/
     }
 }
 

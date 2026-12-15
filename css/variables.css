@@ -1,0 +1,66 @@
+/*
+    ------------- COLORES -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+
+    /* Colores principales */
+
+    --color-primario: #102D50;      /*Azul marino utilizado como color principal*/
+
+    --color-secundario: #D98BAF;        /*Rosa utilizado como color secundario*/
+
+    --color-acento: #B85D8B;        /*Rosa oscuro utilizado para destacar elementos*/
+
+
+    --color-primario-modoOscuro: #D98BAF;        /*Rosa suave utilizado como color principal*/
+
+    --color-secundario-modoOscuro: #B85D8B;      /*Rosa oscuro utilizado como color secundario*/
+
+    --color-acento-modoOscuro: #E9A9C6;           /*Rosa claro utilizado para destacar elementos*/
+
+    /* Colores de fondo */
+
+    --color-fondo: #FFFFFF;     /*Blanco utilizado como fondo principal*/
+
+    --color-fondo-secundario: #EAF1F8;      /*Azul claro utilizado como fondo secundario*/
+
+
+    --color-fondo-modoOscuro: #101A29;           /*Azul marino oscuro utilizado como fondo principal*/
+
+    --color-fondo-secundario-modoOscuro: #1B2B40; /*Azul grisáceo utilizado como fondo secundario*/
+
+
+    --color-interruptor-encendido: #468BF3;     /*Azul celeste para el fondo del interruptor en estado encendido*/
+
+    --color-interruptor-apagado: #000;      /*Negro para el fondo del interruptor en estado apagado*/
+
+    /* Colores de texto */
+
+    --color-titulos: #102D50;       /*Azul marino utilizado para los títulos principales*/
+
+    --color-texto: #34495E;     /*Gris azulado utilizado para textos generales*/
+
+    --color-especificaciones: #102D50;      /*Azul marino utilizado para los textos especificativos*/
+
+
+    --color-titulos-modoOscuro: #D98BAF;         /*Rosa suave utilizado para los títulos principales*/
+
+    --color-texto-modoOscuro: #D6DFEA;           /*Gris azulado claro utilizado para textos generales*/
+
+    --color-especificaciones-modoOscuro: #E9A9C6;       /*Rosa claro utilizado para textos especificativos*/
+
+
+    --color-enlaces: #468BF3;
+
+    /* Colores de bordes */
+
+    --color-borde: #B85D8B;     /*Rosa oscuro utilizado para los bordes y separadores*/
+
+    --color-borde-secundario: #DCE5EF;      /*Azul claro utilizado para los bordes de los fondos secundarios*/
+
+
+    --color-borde-modoOscuro: #B85D8B;     /*Rosa oscuro utilizado para los bordes y separadores*/
+
+    --color-borde-secundario-modoOscuro: #34475F;      /*Azul grisáceo utilizado para los bordes de los fondos secundarios*/
+}

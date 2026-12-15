@@ -10,6 +10,9 @@
         <link rel="stylesheet" href="css/header.css">
         <link rel="stylesheet" href="css/footer.css">
         <link rel="stylesheet" href="css/proyectos_individuales.css">
+
+        <!-- Enlace con Font Awesome para los iconos utilizados -->
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     </head>
     <body>
         <!-- Header principal de la página web -->
@@ -39,8 +42,16 @@
                         <li><a href="contacto.html">Contacto</a></li>
                     </ul>
                 </nav>
-                <div class="CV">
-                    <a href="docs/CV_Pablo_Muino_Rodriguez.pdf" download="CV_Pablo_Muino_Rodriguez.pdf">Descargar CV</a>
+
+                <!-- Enlace de descarga del CV e interruptor del tema de la págna (claro/oscuro) -->
+                <div class="CV_interruptor">
+                    <div class="CV">
+                        <a href="docs/CV_Pablo_Muino_Rodriguez.pdf" download="CV_Pablo_Muino_Rodriguez.pdf"><i class="fa-solid fa-download"></i><span>Descargar CV</span></a>
+                    </div>
+
+                    <div class="interruptor interruptorEncendido">
+                        <span></span>
+                    </div>
                 </div>
             </div>
         </header>
@@ -98,20 +109,19 @@
             <!-- Enlaces de navegación y de contacto -->
             <div class="footerEnlaces">
                 <p>Navegación</p>
-                <div class="footerNavegacion">
+                <nav class="footerNavegacion">
                     <ul>
                         <li><a href="index.html">Inicio</a></li>
                         <li><a href="proyectos.html" class="apartadoSeleccionado">Proyectos</a></li>
                         <li><a href="sobreMi.html">Sobre Mi</a></li>
                         <li><a href="contacto.html">Contacto</a></li>
                     </ul>
-                </div>
-
+                </nav>
                 <p>Contacto</p>
                 <div class="footerContacto">
-                    <a href="mailto:pabmuirod@gmail.com">pabmuirod@gmail.com</a>
-                    <a href="https://www.linkedin.com/in/pablo-muiño-62a3a3372">LinkedIn</a>
-                    <a href="https://github.com/Pablo-Muino">GitHub</a>
+                    <a href="mailto:pabmuirod@gmail.com"><i class="fa-solid fa-envelope"></i>pabmuirod@gmail.com</a>
+                    <a href="https://www.linkedin.com/in/pablo-muiño-62a3a3372"><i class="fa-brands fa-linkedin"></i>LinkedIn</a>
+                    <a href="https://github.com/Pablo-Muino"><i class="fa-brands fa-github"></i>GitHub</a>
                 </div>
             </div>
 
@@ -127,5 +137,7 @@
         <script src="js/proyectos.js"></script>
         <script src="js/proyectos_individuales.js"></script>
         <script src="js/menu_desplegable.js"></script>
+        <script src="js/header.js"></script>
+        <script src="js/cambioColores.js"></script>
     </body>
 </html>

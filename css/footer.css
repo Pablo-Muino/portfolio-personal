@@ -46,7 +46,15 @@ footer {
     display: flex;
     justify-content: space-evenly;      /*Se indica que los elementos del div footerContacto estén espaciados equitativamente*/
     align-items: center;         /*Se indica que los elementos estén centrados*/
-    gap: 70px;      /*Se especifica un espaciado entre elementos de 70px*/
+    text-align: center;     /*Los textos están centrados*/
+    gap: 50px;      /*El espacio entre elementos es de 50px*/
+}
+
+.footerContacto a {
+    display: inline-flex;
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    gap: 10px;      /*El espacio entre elementos es de 10px*/
+    width: fit-content;     /*Se indica que el ancho que ocupe sea sólo el que ocupa su contenido*/
 }
 
 .footerNombre {
@@ -107,10 +115,11 @@ footer {
         flex-direction: column;     /*Se cambiará la disposición de los elementos del nav footerNavegacion y del div footerContacto a columnas*/
         align-items: start;     /*Se alinearán los elementos a la izquierda*/
         gap: 10px;      /*Se modificará el espaciado entre elementos*/
+        font-size: 0.8em;
     }
 
     .footerNombre p {
-        font-size: 1em;     /*Se cambiará el tamaño de fuente del párrafo del div footerNombre*/
+        font-size: 0.9em;     /*Se cambiará el tamaño de fuente del párrafo del div footerNombre*/
         width: 100px;       /*Se cambiará el tamaño del elemento párrafo*/
     }
 
