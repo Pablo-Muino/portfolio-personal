@@ -4,7 +4,9 @@
 
 :root {
 
-    /* Colores principales */
+    /*
+        Colores principales
+    */
 
     --color-primario: #102D50;      /*Azul marino utilizado como color principal*/
 
@@ -13,29 +15,41 @@
     --color-acento: #B85D8B;        /*Rosa oscuro utilizado para destacar elementos*/
 
 
-    --color-primario-modoOscuro: #D98BAF;        /*Rosa suave utilizado como color principal*/
+    --color-primario-modoOscuro: #D98BAF;        /*Rosa suave utilizado como color principal en modo oscuro*/
 
-    --color-secundario-modoOscuro: #B85D8B;      /*Rosa oscuro utilizado como color secundario*/
+    --color-secundario-modoOscuro: #BED9F5;      /*Azul claro utilizado como color secundario en modo oscuro*/
 
-    --color-acento-modoOscuro: #E9A9C6;           /*Rosa claro utilizado para destacar elementos*/
+    --color-acento-modoOscuro: #468BF3;     /*Azul utilizado para destacar elementos en modo oscuro*/
 
-    /* Colores de fondo */
+    /*
+        Colores de fondo
+    */
 
     --color-fondo: #FFFFFF;     /*Blanco utilizado como fondo principal*/
 
     --color-fondo-secundario: #EAF1F8;      /*Azul claro utilizado como fondo secundario*/
 
 
-    --color-fondo-modoOscuro: #101A29;           /*Azul marino oscuro utilizado como fondo principal*/
+    --color-fondo-header-footer: #102D50;       /*Azul marino para el fondo del header y el footer*/
 
-    --color-fondo-secundario-modoOscuro: #1B2B40; /*Azul grisáceo utilizado como fondo secundario*/
+
+    --color-fondo-modoOscuro: #101A29;           /*Azul marino oscuro utilizado como fondo principal en modo oscuro*/
+
+    --color-fondo-secundario-modoOscuro: #E9A9C6;       /*Rosa muy claro utilizado como fondo secundario en modo oscuro*/
+
+
+    --color-fondo-titulos: #E9A9C6;     /*Rosa muy claro para los fondos de los títulos*/
+
+    --color-fondo-titulos-modoOscuro: #EAF1F8;     /*Azul muy claro para los fondos de los títulos en modo oscuro*/
 
 
     --color-interruptor-encendido: #468BF3;     /*Azul celeste para el fondo del interruptor en estado encendido*/
 
     --color-interruptor-apagado: #000;      /*Negro para el fondo del interruptor en estado apagado*/
 
-    /* Colores de texto */
+    /*
+        Colores de texto
+    */
 
     --color-titulos: #102D50;       /*Azul marino utilizado para los títulos principales*/
 
@@ -44,23 +58,45 @@
     --color-especificaciones: #102D50;      /*Azul marino utilizado para los textos especificativos*/
 
 
-    --color-titulos-modoOscuro: #D98BAF;         /*Rosa suave utilizado para los títulos principales*/
+    --color-titulos-modoOscuro: #7CADDF;         /*Azul claro utilizado para los títulos principales en modo oscuro*/
 
-    --color-texto-modoOscuro: #D6DFEA;           /*Gris azulado claro utilizado para textos generales*/
+    --color-texto-modoOscuro: #D6DFEA;           /*Gris azulado claro utilizado para textos generales en modo oscuro*/
 
-    --color-especificaciones-modoOscuro: #E9A9C6;       /*Rosa claro utilizado para textos especificativos*/
+    --color-especificaciones-modoOscuro: #E9A9C6;       /*Rosa claro utilizado para textos especificativos en modo oscuro*/
 
 
-    --color-enlaces: #468BF3;
+    --color-enlaces: #468BF3;       /*Azul para los enlaces*/
 
-    /* Colores de bordes */
+    --color-enlaces-modoOscuro: #EC4C9C;        /*Rosa para los enlaces en modo oscuro*/
+
+    /*
+        Colores de bordes 
+    */
 
     --color-borde: #B85D8B;     /*Rosa oscuro utilizado para los bordes y separadores*/
 
-    --color-borde-secundario: #DCE5EF;      /*Azul claro utilizado para los bordes de los fondos secundarios*/
+    --color-borde-secundario: #7CADDF;      /*Azul utilizado para los bordes de los fondos secundarios*/
+
+    --color-borde-modoOscuro: #7CADDF;      /*Azul utilizado para los bordes y separadores en modo oscuro*/
+
+    --color-borde-secundario-modoOscuro: #B85D8B;       /*Rosa oscuro utilizado para los bordes de los fondos secundarios en modo oscuro*/
+}
+
+/*
+    ------------- BORDES -----------------------------------------------------------------------------------------------
+*/
+
+:root {
+
+    /*
+        Bordes predeterminados
+    */
+    --borde-principal: 5px solid var(--color-borde);
+
+    --borde-secundario: 5px solid var(--color-borde-secundario);
 
 
-    --color-borde-modoOscuro: #B85D8B;     /*Rosa oscuro utilizado para los bordes y separadores*/
+    --borde-principal-modoOscuro: 5px solid var(--color-borde-modoOscuro);
 
-    --color-borde-secundario-modoOscuro: #34475F;      /*Azul grisáceo utilizado para los bordes de los fondos secundarios*/
+    --borde-secundario-modoOscuro: 5px solid var(--color-borde-secundario-modoOscuro);
 }

@@ -5,10 +5,33 @@ footer {
     padding: 0 20px;        /*El footer tendrá un padding de 20px a ambos lados*/
     width: calc(100% - 40px);       /*Al haber indicado el padding el ancho debe de ser el total menos este*/
     height: 40dvh;      /*Se especifica que el alto del header sea 40dvh, es decir, que ocupe un 40% de la pantalla completa*/
-    background-color: #102d50;
+    background-color: var(--color-fondo-header-footer);
     display: flex;
     justify-content: space-around;      /*Se especifica que los elementos del footer estén espaciados equitativamente teniendo el mismo espacio a su alrededor*/
     align-items: center;        /*Se especifica que los elementos del footer estén alineados en el centro*/
+}
+
+footer .footerEnlaces p {
+    font-weight: bold;      /*Se indica que los párrados del div footerEnlaces se muestren en negrita*/
+    color: var(--color-acento);
+    font-size: 1.5em;       /*Se indica que los párrafos del div footerEnlaces tengan un tamaño de 1.5em*/
+    transition: color 0.5s;
+}
+
+footer.modoOscuro .footerEnlaces p {
+    color: var(--color-acento-modoOscuro);
+}
+
+footer img {
+    height: calc(20dvh - 10px);     /*El alto de la imagen será 30dvh menos lo que ocupa su borde*/
+    width: calc(20dvh - 10px);      /*El ancho de la imagen será 30dvh menos lo que ocupa su borde*/
+    object-fit: cover;      /*Se indica que la imagen debe de cubrir todo su contenedor*/
+    border: var(--borde-principal);      /*Se le pone un borde de 5px*/
+    transition: border 0.5s;
+}
+
+footer.modoOscuro img {
+    border: var(--borde-principal-modoOscuro);
 }
 
 .footerEnlaces {
@@ -17,12 +40,6 @@ footer {
     justify-content: center;        /*Se indica que los enlaces estén centrados*/
     align-items: start;     /*Se indica que los enlaces se alineen a la izquierda*/
     gap: 20px;      /*Se especifica un espaciado entre los enlaces de 20px*/
-}
-
-.footerEnlaces p {
-    font-weight: bold;      /*Se indica que los párrados del div footerEnlaces se muestren en negrita*/
-    color: #b85d8b;
-    font-size: 1.5em;       /*Se indica que los párrafos del div footerEnlaces tengan un tamaño de 1.5em*/
 }
 
 .footerEnlaces a:not(.apartadoSeleccionado) {
@@ -65,17 +82,10 @@ footer {
     gap: 20px;      /*Se especifica un espaciado entre los elementos de 20px*/
 }
 
-.footerNombre img {
-    height: calc(20dvh - 10px);     /*El alto de la imagen será 30dvh menos lo que ocupa su borde*/
-    width: calc(20dvh - 10px);      /*El ancho de la imagen será 30dvh menos lo que ocupa su borde*/
-    object-fit: cover;      /*Se indica que la imagen debe de cubrir todo su contenedor*/
-    border: 5px solid #b85d8b;      /*Se le pone un borde de 5px*/
-}
-
 .footerNombre p {
     font-weight: bold;      /*Se indica que el texto sea en negrita*/
     font-size: 1.2em;       /*Se indica que el tamaño de fuente sea 1.2em*/
-    color: white;       /*Se indica que el color de la fuente del texto sea blanco*/
+    color: white;
     text-align: center;     /*Se indica que el texto está centrado*/
 }
 

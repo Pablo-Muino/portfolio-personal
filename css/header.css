@@ -1,4 +1,3 @@
-
 /*
     ------------- PROPIEDADES DEL HEADER -----------------------------------------------------------------------------------------------
 */
@@ -6,7 +5,7 @@ header {
     padding: 0 20px;        /*El header tendrá un padding de 20px a ambos lados*/
     width: calc(100% - 40px);       /*Al haber indicado el padding el ancho debe de ser el total menos este*/
     height: 15dvh;      /*Se especifica que el alto del header sea 15dvh, es decir, que ocupe un 15% de la pantalla completa*/
-    background-color: #102d50;
+    background-color: var(--color-fondo-header-footer);
     display: flex;
     justify-content: space-evenly;      /*Se especifica que los elementos del header estén espaciados equitativamente*/
     align-items: center;        /*Se especifica que los elementos del header estén alineados en el centro*/
@@ -26,7 +25,7 @@ header {
     height: calc(10dvh - 10px);     /*El alto de la imagen será 10dvh menos lo que ocupa su borde*/
     width: calc(10dvh - 10px);      /*El ancho de la imagen será 10dvh menos lo que ocupa su borde*/
     object-fit: cover;      /*Se indica que la imagen debe de cubrir todo su contenedor*/
-    border: 5px solid #b85d8b;      /*Se le pone un borde de 5px*/
+    border: var(--borde-principal);      /*Se le pone un borde de 5px*/
     border-radius: 50%;     /*Se indica que la imagen tenga un borde circular*/
 }
 
@@ -74,8 +73,8 @@ header {
 }
 
 .CV {
-    background-color: #D98BAF;      /*Se especifica que el fondo del div CV sea de este color*/
-    border: 5px solid #b85d8b;      /*Se le añade un borde de 5px*/
+    background-color: var(--color-secundario);      /*Se especifica que el fondo del div CV sea de este color*/
+    border: 5px solid var(--color-acento);      /*Se le añade un borde de 5px*/
     padding: 10px;      /*Se le indica que haya espaciado de 10px alrededor del contenido*/
     color: white;       /*El color de la fuente será blanco*/
     font-size: 1.1em;       /*El tamaño de fuente será 1.1em*/
@@ -97,6 +96,10 @@ header {
     filter: hue-rotate(24deg);      /*Se cambiará el tono del div CV 24 grados en el círculo cromático de colores*/
 }
 
+.CV a:hover {
+    transform: none;
+}
+
 .abrirMenu, .cerrarMenu {
     display: none;      /*Los botones de abrir y cerrar el menú desplegable no aparecerán en un principio*/
 }
@@ -107,8 +110,12 @@ header {
     border-radius: 75px;        /*Los bordes están semi redondeados*/
     cursor: pointer;        /*El cursor cambiará al pasar por encima del elemento*/
     position: relative;
-    transition: background-color 0.5s;      /*Se le asigna una transición en el color de fondo que durará 0.5s*/
     background-color: #a6dfe0;
+    transition: background-color 0.5s;      /*Se le asigna una transición en el color de fondo que durará 0.5s*/
+}
+
+.interruptor.modoOscuro {
+    background-color: black;
 }
 
 .interruptor span {
@@ -123,11 +130,7 @@ header {
     transition: left 0.5s;      /*Se le asigna una transición a la posición izquierda que durará 0.5s*/
 }
 
-.modoOscuro {
-    background-color: #000;
-}
-
-.modoOscuro span {
+.modoOscuro .interruptor span {
     left: 0;
     background-image: radial-gradient(#ccc, #555);
 }

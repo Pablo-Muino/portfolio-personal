@@ -1,0 +1,169 @@
+@import url('https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;600;700&display=swap');
+
+/*
+    ------------- PROPIEDADES GENERALES ------------------------------------------------------------------------------------------------
+*/
+* {
+    margin: 0;      /*Propiedades iniciales para todos los componentes*/
+    padding: 0;
+}
+
+body {
+    height: 100vh;      /*Se especifica que el body ocupe toda la pantalla*/
+    font-family: 'JetBrains Mono', monospace;        /*Se especifica la fuente que se va a usar*/
+    background-color: var(--color-fondo);
+    transition: background-color 0.5s;      /*Se le asigna una transición en el color de fondo que durará 0.5s*/
+}
+
+body.modoOscuro {
+    background-color: var(--color-fondo-modoOscuro);
+}
+
+h1 {
+    font-size: 3em;     /*Se indica que los títulos principales tengan un tamaño de fuente de 3em*/
+    color: var(--color-titulos);
+    transition: color 0.5s;     /*Se le asigna una transición en el color de fuente que durará 0.5s*/
+    background-color: transparent;
+}
+
+h1.modoOscuro {
+    color: var(--color-titulos-modoOscuro);
+}
+
+h2, h3 {
+    background-color: transparent;
+    color: var(--color-titulos);
+}
+
+p, ul {
+    color: var(--color-texto);
+    transition: color 0.5s;     /*Se le asigna una transición en el color de fuente que durará 0.5s*/
+    background-color: transparent;
+}
+
+p.modoOscuro, ul.modoOscuro {
+    color: var(--color-texto-modoOscuro);
+}
+
+a {
+    color: var(--color-acento);
+    font-weight: bold;      /*Se le indica que vaya en negrita*/
+    font-size: 1.2em;       /*Se indica que el tamaño de la fuente sea mayor que la del resto*/
+    text-decoration: none;      /*Se indica que los hipervínculos del div footerEnlaces no tengan ningún estilo*/
+    transition: transform 0.5s, color 0.5s;     /*Se le asigna una transición en el tamaño y otra en el color de fuente que durará 0.5s*/
+}
+
+a:hover {        /*Efecto que se realizará sobre los hipervínculos al pasar el ratón por encima*/
+    transform: scale(1.1);      /*Se escala el tamaño del hipervínculo a 1.1 veces su tamaño original*/
+}
+
+a.modoOscuro {
+    color: var(--color-acento-modoOscuro);
+}
+
+header .apartados a:hover, footer .footerEnlaces a:hover{     /*Efecto que se realizará sobre los hipervínculos del header y footer al pasar el ratón por encima*/
+    color: var(--color-secundario);
+}
+
+header a.modoOscuro:hover, footer a.modoOscuro:hover {
+    color: var(--color-secundario-modoOscuro);
+}
+
+.titulo {
+    background-color: var(--color-fondo-titulos);      /*Todos los títulos de las secciones tendrán un fondo de color diferente*/
+    border: var(--borde-principal);      /*Todos los títulos de las secciones tendrán un borde de color especifico*/
+    width: calc(100% - 110px);      /*El ancho de los titulos será el 100% menos el padding izquierdo y menos el tamaño del borde*/
+    height: 70px;       /*La altura de los titulos será de 70px*/
+    display: flex;
+    justify-content: start;     /*Los titulos están a la izquierda respecto al eje principal*/
+    align-items: center;        /*Los titulos están centrados respecto al eje horizontal*/
+    padding-left: 100px;        /*Los titulos tiene un espaciado a la izquierda de 100px*/
+    margin-top: 80px;       /*Tienen un espacio superior de 80px*/
+    margin-bottom: 60px;        /*Tienen un espacio inferior de 60px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición en el color de fondo y otra en el borde que durará 0.5s*/
+}
+
+.titulo.modoOscuro {
+    background-color: var(--color-fondo-titulos-modoOscuro);
+    border: var(--borde-principal-modoOscuro);
+}
+
+img {
+    border: var(--borde-principal);      /*Se le pone un borde de 5px*/
+}
+
+img.modoOscuro {
+    border: var(--borde-principal-modoOscuro);
+}
+
+.proyecto {
+    background-color: var(--color-fondo-secundario);      /*Se establece un fondo de color diferente para diferenciar la "tarjeta" de proyecto*/
+    border: var(--borde-secundario);       /*Se establece un borde para la "tarjeta"*/
+    border-radius: 15px;        /*Este borde será semi cuadrado*/
+    height: auto;       /*La altura será la que ocupe el propio contenido*/
+    width: 80%;     /*Ocupara el 80% del espacio total*/
+    display: flex;
+    justify-content: space-between;     /*Los elementos de la "tarjeta" tendrán un espacio entre ellos*/
+    gap: 20px;      /*Habrá un espacio entre elementos de 20px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición en el color de fondo y otra en el borde que durará 0.5s*/
+}
+
+.proyecto.modoOscuro {
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-secundario-modoOscuro);
+}
+
+.proyecto:nth-child(even){
+    flex-direction: row-reverse;        /*Los proyectos pares tendrán la disposición invertida*/
+}
+
+.proyecto .textos{
+    display: flex;
+    flex-direction: column;     /*Se indica que los textos de la "tarjeta" estarán dispuestos en una sola columna*/
+    justify-content: center;        /*Se indica que los textos estén centrados en el eje principal*/
+    align-items: start;     /*Se indica que los textos estarán alineados a la izquierdad en el eje horizontal*/
+    gap: 10px;      /*Se indica un espacio entre textos*/
+    padding: 10px 0 10px 25px;      /*Se especifica que los textos tengan un espacio de 10px arriba, 10px abajo y 25px a la izquierda*/
+}
+
+.proyecto:nth-child(even) .textos{
+    align-items: end;       /*Los textos de los proyectos pares están alineados a la derecha*/
+    text-align: right;      /*Los textos están alineados a la derecha*/
+    padding: 10px 25px 10px 0;      /*El espaciado es de 10px arriba, 25 a la derecha y 10px a la izquierda*/
+}
+
+.proyecto .textos p{
+    color: var(--color-texto);
+}
+
+.proyecto .textos a{
+    margin-top: 10px;       /*Se especifica que el enlace a la página Proyecto Individual tenga un margen superior de 10px*/
+    color: var(--color-enlaces);
+}
+
+.proyecto.modoOscuro .textos a {
+    color: var(--color-enlaces-modoOscuro);
+}
+
+.proyecto img {
+    height: 200px;       /*La altura de la imagen será la misma que la de la "tarjeta"*/
+    width: 200px;       /*El ancho de la imagen es de 200px*/
+    border-radius: 5%;      /*La imagen será semi cuadrada*/
+    object-fit: cover;      /*Se especifica que la imagen debe cubrir todo su contenedor*/
+    border: none;
+}
+
+.proyecto .textos .textoTecnologias {
+    color: var(--color-texto);
+    font-weight: bold;      /*Las tecnologías especificadas en la "tarjeta" sobre el proyecto estarán en negrita*/
+}
+
+@media screen and (max-width: 750px) {      /*Media query que se efectuará cuando la pantalla tenga como máximo 750px de ancho*/
+    .titulo {
+        width: calc(100% - 30px);       /*El ancho pasará a ser del 100% menos el espacio a la izquierda y lo que ocupan los bordes*/
+        padding-left: 20px;     /*El espacio a la izquierda se reducirá*/
+        margin-top: 10px;       /*El espacio superior se reducirá*/
+        margin-bottom: 30px;        /*El espacio inferior se reducirá*/
+        font-size: 0.9em;       /*El tamaño de fuente de los títulos será menor*/
+    }
+}
