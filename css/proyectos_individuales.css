@@ -34,21 +34,31 @@
 .imagenes img {
     display: block;     /*Se especifica que la imagen sea un elemento bloque*/
     object-fit: cover;      /*La imagen ocupa todo el espacio posible*/
-    border: 5px solid #dce5ef;
+    border: var(--borde-principal);
     width: 100%;     /*La imagen ocupa de ancho un 80% del espacio total*/
+    transition: border 0.5s;        /*Se le asigna una transición al borde que durará 0.5s*/
 }
 
-.imagenes button{
+.imagenes img.modoOscuro {
+    border: var(--borde-principal-modoOscuro);
+}
+
+.imagenes button {
     position: absolute;     /*Los botones están posicionados fuera del flujo normal*/
     height: 100%;       /*La altura es del 100% del espacio posible*/
     background-color: transparent;
     border: none;
     font-size: 6em;     /*El tamaño de fuente es de 6em*/
-    color: #F5DCE9;
+    color: white;
     cursor: pointer;        /*Al pasar el ratón por encima cambiará el icono*/
-    text-shadow: 2px 3px 4px #b85d8b;       /*El texto de los botones tienen un sombreado*/
+    text-shadow: 2px 3px 4px var(--color-acento);       /*El texto de los botones tienen un sombreado*/
     padding-right: 10px;        /*Hay un espaciado izquierdo de 10px*/
     padding-left: 10px;     /*Hay un espaciado derecho de 10px*/
+    transition: text-shadow 0.5s;       /*Se le asigna una transición en el sombreado que durará 0.5s*/
+}
+
+.imagenes button.modoOscuro {
+    text-shadow: 2px 3px 4px var(--color-acento-modoOscuro);
 }
 
 .imagenes button:hover {
@@ -121,8 +131,8 @@
     ------------- PROPIEDADES DEL DIV INFORMACION ------------------------------------------------------------------------
 */
 .informacion {
-    background-color: #EAF1F8;
-    border: 5px solid #dce5ef;
+    background-color: var(--color-fondo-secundario);
+    border: var(--borde-secundario);
     display: flex;
     justify-content: space-evenly;      /*Los elementos del div informacion están espaciados equitativamente*/
     align-items: center;        /*Los elementos están centrados en el eje horizontal*/
@@ -130,6 +140,16 @@
     width: calc(100% - 10px);       /*El ancho del div es el 100% menos lo que ocupe el borde*/
     padding-top: 25px;      /*El espaciado superior es de 25px*/
     padding-bottom: 25px;       /*El espaciado inferiior es de 25px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición en el color de fondo y otra en el borde que durarán 0.5s*/
+}
+
+.informacion p, .informacion li {
+    color: var(--color-texto);
+}
+
+.informacion.modoOscuro {
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-secundario-modoOscuro);
 }
 
 .detallesVolver {
@@ -147,8 +167,8 @@
 }
 
 .detallesVolver .detalles {
-    background-color: #F5DCE9;
-    border: 5px solid #b85d8b;
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-secundario-modoOscuro);
     border-radius: 25px;        /*Se indica que el div detalles sea semi cuadrado*/
     display: flex;
     flex-direction: column;     /*Los elementos del div están dispuestos en una sola columna*/
@@ -157,6 +177,12 @@
     gap: 15px;      /*El espaciado entre elementos es de 15px*/
     width: 30dvh;       /*El ancho del div detalles es de 30dvh*/
     padding: 20px;      /*El espaciado alrededor del div es de 20px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición en el color de fondo y otra en el borde que durarán 0.5s*/
+}
+
+.detallesVolver .detalles.modoOscuro {
+    background-color: var(--color-fondo-secundario);
+    border: var(--borde-secundario);
 }
 
 .detallesVolver .detalles a {

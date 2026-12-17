@@ -48,15 +48,25 @@
 /*
     ------------- PROPIEDADES DEL DIV INFORMACION --------------------------------------------------------------------------------------
 */
-.informacion {
-    background-color: #EAF1F8;
-    border: 5px solid #dce5ef;
+.informacion_sobreMi {
+    background-color: var(--color-fondo-secundario);
+    border: var(--borde-secundario);
     width: calc(100% - 10px);       /*El ancho del div es el 100% disponible menos los 10px que ocupan los bordes*/
     height: auto;       /*La altura del div será lo que ocupe su interior*/
     display: flex;
     justify-content: space-evenly;      /*Los elementos están distribuidos equitativamente en el eje principal*/
     align-items: start;     /*Los elementos están alineados a la izquierda en el eje horizontal*/
     padding-top: 50px;      /*El espaciado superior es de 50px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición en el color de fono y otra en el borde que durarán 0.5s*/
+}
+
+.informacion_sobreMi.modoOscuro {
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-secundario-modoOscuro);
+}
+
+.informacion_sobreMi p, .informacion_sobreMi li {
+    color: var(--color-texto);
 }
 
 .imagenHabilidades {
@@ -85,16 +95,30 @@
     width: 250px;       /*El ancho de la imagen es de 250px*/
     height: 250px;      /*El alto de la imagen es de 250px*/
     object-fit: cover;      /*La imagen ocupa todo el espacio posible*/
-    border: 5px solid #b85d8b;
+    border: var(--borde-principal);
     border-radius: 25px;        /*La imagen es semi cuadrada*/
+    transition: border 0.5s;        /*Se le asigna una transición al borde de 0.5s*/
+}
+
+.imagenCV img.modoOscuro {
+    border: var(--borde-secundario);
 }
 
 .imagenCV a {
-    background-color: #D98BAF;
-    border: 5px solid #b85d8b;
-    color: white;
+    display: inline-flex;
+    align-items: center;        /*Los elementos están centrados en el eje horizontal*/
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-principal);
+    color: var(--color-texto);
+    gap: 10px;      /*El espacio entre elementos es de 10px*/
+    width: fit-content;     /*Se indica que el ancho que ocupe sea sólo el que ocupa su contenido*/
     padding: 10px 20px 10px 20px;       /*El espaciado alrededor es de 10px arriba, 20px a la derecha, 10px abajo y 20px a la izquierda*/
-    transition: filter 0.5s;        /*Se atribuye una transición al enlace que durará 0.5s*/
+    transition: filter 0.5s, background-color 0.5s, border 0.5s;        /*Se atribuye una transición al enlace, otra al color de fondo y otra al borde que durarán 0.5s*/
+}
+
+.imagenCV a.modoOscuro {
+    background-color: var(--color-fondo-secundario);
+    border: var(--borde-secundario);
 }
 
 .imagenCV a:hover {       /*Efecto que se realizará el div CV al pasar el ratón por encima*/
@@ -102,16 +126,22 @@
 }
 
 .habilidadesTecnicas {
-    background-color: #F5DCE9;
-    border: 5px solid #b85d8b;
-    width: 40dvh;
-    border-radius: 25px;
+    background-color: var(--color-fondo-secundario-modoOscuro);
+    border: var(--borde-secundario-modoOscuro);
+    width: 40dvh;       /*Tiene un ancho de 40dvh*/
+    border-radius: 25px;        /*Los bordes están semi redondeados*/
     display: flex;
     flex-direction: column;     /*Los elementos del div están dispuestos en una sola columna*/
     justify-content: center;        /*Los elementos del div están centrados en el eje principal*/
     align-items: start;     /*Los elementos del div están centrados en el eje horizontal*/
     gap: 15px;      /*El espaciado entre elementos es de 15px*/
     padding: 20px;      /*El espaciado alrededor del div es de 20px*/
+    transition: background-color 0.5s, border 0.5s;     /*Se le asigna una transición al color de fondo y al borde que durarán 0.5s*/
+}
+
+.habilidadesTecnicas.modoOscuro {
+    background-color: var(--color-fondo-secundario);
+    border: var(--borde-secundario);
 }
 
 .habilidadesTecnicas ul {
@@ -145,13 +175,14 @@
 }
 
 .contenedorExperiencia li, .contenedorFormacion li, .cursosCertificaciones li {
-    width: 100dvh;      /*Los elementos de las listas tienen un ancho de 100dvh*/
+    width: 110dvh;      /*Los elementos de las listas tienen un ancho de 110dvh*/
 }
 
 .contenedorExperiencia .experiencia div, .contenedorFormacion .formacion div, .cursosCertificaciones .curso div {
     display: flex;
     justify-content: space-between;     /*Los elementos de los div están distribudiso equitativamente en el eje principal*/
     align-items: start;     /*Los elementos del div están alineados a la izquierda en el eje horizontal*/
+    gap: 20px;      /*El espacio entre elementos es de 20px*/
 }
 
 .tituloExperiencia, .tituloFormacion, .tituloCurso {

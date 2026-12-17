@@ -20,42 +20,6 @@
     margin-right: 300px;        /*Al estar los elementos alineados a la izquierda se establece un margen para que estos queden centrados*/
 }
 
-.proyecto {
-    background-color: #eaf1f8;      /*Se establece un fondo de color diferente para diferenciar la "tarjeta" de proyecto*/
-    border: 2.5px solid  #dce5ef;       /*Se establece un borde para la "tarjeta"*/
-    border-radius: 15px;        /*Este borde será semi cuadrado*/
-    height: auto;       /*La altura será la que ocupe el propio contenido*/
-    width: 80%;     /*Ocupara el 80% del espacio total*/
-    display: flex;
-    justify-content: space-between;     /*Los elementos de la "tarjeta" tendrán un espacio entre ellos*/
-    gap: 20px;      /*Habrá un espacio entre elementos de 20px*/
-}
-
-.proyecto .textos{
-    display: flex;
-    flex-direction: column;     /*Se indica que los textos de la "tarjeta" estarán dispuestos en una sola columna*/
-    justify-content: center;        /*Se indica que los textos estén centrados en el eje principal*/
-    align-items: start;     /*Se indica que los textos estarán alineados a la izquierdad en el eje horizontal*/
-    gap: 10px;      /*Se indica un espacio entre textos*/
-    padding: 10px 0 10px 25px;      /*Se especifica que los textos tengan un espacio de 10px arriba, 10px abajo y 25px a la izquierda*/
-}
-
-.proyecto .textos a{
-    margin-top: 10px;       /*Se especifica que el enlace a la página Proyecto Individual tenga un margen superior de 10px*/
-}
-
-.proyecto img {
-    height: 200px;       /*La altura de la imagen será la misma que la de la "tarjeta"*/
-    width: 200px;       /*El ancho de la imagen es de 200px*/
-    border-radius: 5%;      /*La imagen será semi cuadrada*/
-    object-fit: cover;      /*Se especifica que la imagen debe cubrir todo su contenedor*/
-}
-
-.proyecto .textos .textoTecnologias {
-    color: #102d50;
-    font-weight: bold;      /*Las tecnologías especificadas en la "tarjeta" sobre el proyecto estarán en negrita*/
-}
-
 @media screen and (max-width: 1000px) {     /*Media query que se efectuará cuando la pantalla tenga como máximo 1000px de ancho*/
     .proyectoActual .contenido {
         margin-right: 100px;        /*Se cambiará el margen derecho a 100px*/
@@ -173,52 +137,6 @@
     align-items: end;       /*Los elementos estarán alineados a la derecha en el eje horizontal*/
     gap: 75px;
     margin-right: 300px;        /*Al estar los elementos alineados a la izquierda se establece un margen para que estos queden centrados*/
-}
-
-.proyecto {
-    background-color: #eaf1f8;      /*Se establece un fondo de color diferente para diferenciar la "tarjeta" de proyecto*/
-    border: 2.5px solid  #dce5ef;       /*Se establece un borde para la "tarjeta"*/
-    border-radius: 15px;        /*Este borde será semi cuadrado*/
-    height: auto;       /*La altura será la que ocupe el propio contenido*/
-    width: 80%;     /*Ocupara el 80% del espacio total*/
-    display: flex;
-    justify-content: space-between;     /*Los elementos de la "tarjeta" tendrán un espacio entre ellos*/
-    gap: 20px;      /*Habrá un espacio entre elementos de 20px*/
-}
-
-.proyecto:nth-child(even){
-    flex-direction: row-reverse;        /*Los proyectos pares tendrán la disposición invertida*/
-}
-
-.proyecto .textos{
-    display: flex;
-    flex-direction: column;     /*Se indica que los textos de la "tarjeta" estarán dispuestos en una sola columna*/
-    justify-content: center;        /*Se indica que los textos estén centrados en el eje principal*/
-    align-items: start;     /*Se indica que los textos estarán alineados a la izquierdad en el eje horizontal*/
-    gap: 10px;      /*Se indica un espacio entre textos*/
-    padding: 10px 0 10px 25px;      /*Se especifica que los textos tengan un espacio de 10px arriba, 10px abajo y 25px a la izquierda*/
-}
-
-.proyecto:nth-child(even) .textos{
-    align-items: end;       /*Los textos de los proyectos pares están alineados a la derecha*/
-    text-align: right;
-    padding: 10px 25px 10px 0;      /*El espaciado es de 10px arriba, 25 a la derecha y 10px a la izquierda*/
-}
-
-.proyecto .textos a{
-    margin-top: 10px;       /*Se especifica que el enlace a la página Proyecto Individual tenga un margen superior de 10px*/
-}
-
-.proyecto img {
-    height: 200px;       /*La altura de la imagen será la misma que la de la "tarjeta"*/
-    width: 200px;       /*El ancho de la imagen es de 200px*/
-    border-radius: 5%;      /*La imagen será semi cuadrada*/
-    object-fit: cover;      /*Se especifica que la imagen debe cubrir todo su contenedor*/
-}
-
-.proyecto .textos .textoTecnologias {
-    color: #102d50;
-    font-weight: bold;      /*Las tecnologías especificadas en la "tarjeta" sobre el proyecto estarán en negrita*/
 }
 
 @media screen and (max-width: 1000px) {     /*Media query que se efectuará cuando la pantalla tenga como máximo 1000px de ancho*/

@@ -51,14 +51,13 @@
         Colores de texto
     */
 
-    --color-titulos: #102D50;       /*Azul marino utilizado para los títulos principales*/
+    --color-titulos: #102D50;       /*Azul marino utilizado para los títulos de secciones*/
+
 
     --color-texto: #34495E;     /*Gris azulado utilizado para textos generales*/
 
     --color-especificaciones: #102D50;      /*Azul marino utilizado para los textos especificativos*/
 
-
-    --color-titulos-modoOscuro: #7CADDF;         /*Azul claro utilizado para los títulos principales en modo oscuro*/
 
     --color-texto-modoOscuro: #D6DFEA;           /*Gris azulado claro utilizado para textos generales en modo oscuro*/
 

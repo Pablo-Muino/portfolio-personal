@@ -21,14 +21,16 @@ body.modoOscuro {
 
 h1 {
     font-size: 3em;     /*Se indica que los títulos principales tengan un tamaño de fuente de 3em*/
-    color: var(--color-titulos);
+    color: var(--color-acento);
     transition: color 0.5s;     /*Se le asigna una transición en el color de fuente que durará 0.5s*/
     background-color: transparent;
 }
 
 h1.modoOscuro {
-    color: var(--color-titulos-modoOscuro);
+    color: var(--color-acento-modoOscuro);
 }
+
+
 
 h2, h3 {
     background-color: transparent;
